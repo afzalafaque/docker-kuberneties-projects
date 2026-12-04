@@ -262,3 +262,13 @@ The next phase involved:
 - Preparing containerd for Kubernetes.
 - Installing kubeadm, kubelet and kubectl.
 
+- ## 15. Screenshot Evidence
+
+### Master Node Network Configuration
+
+![Master Network Configuration](../screenshots/kubernetes-network-connectivity.png)
+
+### Three-Node Cluster Registration
+
+![Kubernetes Nodes](../screenshots/kubernetes-nodes-ready.png)
+
